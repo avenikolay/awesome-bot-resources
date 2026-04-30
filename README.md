@@ -57,6 +57,9 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 **Go:**
 - [telebot](https://github.com/tucnak/telebot) - Clean Go framework
 
+#### Example Bots
+- [Cyber Collector](https://t.me/cybercollectorbot) - Free Telegram bot for downloading TikTok (no watermark), Instagram Reels/Stories, YouTube+Shorts, X/Twitter, Facebook videos. No signup, no ads. [Website](https://cybercollector.hitkey.io)
+
 ### Discord
 
 #### Official
